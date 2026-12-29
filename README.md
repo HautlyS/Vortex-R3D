@@ -58,12 +58,31 @@ techno-sutra-demo/
 │   ├── lib.rs               # GamePlugin + states
 │   ├── loading.rs           # Asset loading
 │   ├── panorama.rs          # Equirect→Cubemap conversion
-│   ├── camera_controller.rs # First-person controls
-│   └── character.rs         # GLB + spatial audio
+│   ├── character.rs         # GLB + spatial audio
+│   ├── routes.rs            # Scene routes
+│   ├── room_audio.rs        # Room audio
+│   ├── energy_particles.rs  # Particle effects
+│   ├── portal_transition.rs # Portal transitions
+│   ├── vortex_transition.rs # Vortex transitions
+│   ├── camera/              # Desktop / VR / WebXR cameras
+│   ├── input/               # Desktop / touch / VR / WebXR input
+│   ├── platform/            # Desktop / VR / WebXR platform glue
+│   ├── core/                # Core types
+│   ├── player/              # Player
+│   ├── world/               # World / scene
+│   ├── glb_character/       # GLB character loading
+│   ├── book_reader/         # In-world book reader (animation/content/ui)
+│   ├── holographic/         # Holographic effects
+│   ├── ibl/                 # Image-based lighting (analysis/light probes)
+│   ├── portals/             # Portals
+│   ├── post_process/        # Post-processing
+│   └── upload_room/         # Upload room (file picker/scene/ui)
 ├── assets/
-│   ├── panoramas/demo.jpg   # 4096x2048 equirectangular
-│   ├── models/character.glb # 3D character
-│   └── audio/dialogue.ogg   # Character audio
+│   ├── panoramas/           # demo.jpg, demo2.jpg, demo3.jpg (equirectangular)
+│   ├── models/              # modelo1.glb, modelo2.glb, modelo3.glb
+│   ├── audio/               # dialogue, modelo1-3, soundtrack1-3
+│   ├── shaders/             # WGSL shaders (portal/vortex/post-process)
+│   └── icons/
 ├── Cargo.toml
 ├── index.html               # WASM template
 └── Trunk.toml               # WASM build config
